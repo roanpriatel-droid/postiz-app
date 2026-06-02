@@ -102,6 +102,27 @@ export const useMenuItem = () => {
       path: '/media',
     },
     {
+      name: t('bulk', 'Bulk'),
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+        >
+          <path
+            d="M10 1.5V13.5M10 13.5L5.5 9M10 13.5L14.5 9M2.5 14V15.5C2.5 16.6046 3.39543 17.5 4.5 17.5H15.5C16.6046 17.5 17.5 16.6046 17.5 15.5V14"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      ),
+      path: '/bulk-upload',
+    },
+    {
       name: t('plugs', 'Plugs'),
       icon: (
         <svg
